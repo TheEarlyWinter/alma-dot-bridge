@@ -1,0 +1,42 @@
+{
+  "id": "alma-dot-bridge",
+  "name": "Alma–Dot Bridge",
+  "version": "0.1.0",
+  "description": "Opt-in local event bridge: captures completion/failure/permission signals only for registered Alma/OpenCode sessions and persists minimal envelopes for Dot to query locally.",
+  "author": "Qingyu (prototype)",
+  "main": "main.ts",
+  "engines": { "alma": ">=0.1.0" },
+  "type": ["tool", "ui", "integration"],
+  "permissions": ["tools:register"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "tools": [
+      { "id": "register_task", "name": "Register Task", "description": "Explicitly opt in a Dot task/session for event capture" },
+      { "id": "unregister_task", "name": "Unregister Task", "description": "Stop capturing a registered Dot task" },
+      { "id": "list_tasks", "name": "List Tasks", "description": "List registered tasks and round phases" },
+      { "id": "get_task_status", "name": "Get Task Status", "description": "Get one registered task's round state" },
+      { "id": "list_events", "name": "List Events", "description": "List minimal envelopes for one registered task" },
+      { "id": "get_stream_state", "name": "Get Stream State", "description": "Get persisted OpenCode SSE stream state, if any" }
+    ],
+    "commands": [
+      { "id": "show_status", "title": "Alma–Dot Bridge: Show Status", "category": "Alma–Dot Bridge" }
+    ],
+    "configuration": {
+      "title": "Alma–Dot Bridge",
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "default": false,
+          "description": "Master opt-in. When false the plugin subscribes to nothing and collects nothing."
+        },
+        "enablePanel": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the local status panel for registered tasks."
+        }
+      }
+    }
+  },
+  "license": "MIT",
+  "keywords": ["dot", "events", "opencode", "opt-in"]
+}

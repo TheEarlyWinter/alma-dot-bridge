@@ -1,0 +1,11 @@
+{
+  "name": "alma-dot-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Opt-in local Alma/OpenCode event bridge prototype for Dot (mock-tested, no live install).",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

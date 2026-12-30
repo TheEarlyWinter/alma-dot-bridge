@@ -1,0 +1,4 @@
+{"id":"evt-demo-1","created":1735689601000,"type":"session.execution.started","data":{"sessionID":"ses-demo-1"}}
+{"id":"evt-demo-2","created":1735689602000,"type":"permission.asked","data":{"sessionID":"ses-demo-1"}}
+{"id":"evt-demo-3","created":1735689603000,"type":"session.execution.succeeded","data":{"sessionID":"ses-demo-1"}}
+{"id":"evt-other-1","created":1735689604000,"type":"session.execution.succeeded","data":{"sessionID":"ses-other"}}
